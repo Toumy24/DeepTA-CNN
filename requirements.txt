@@ -1,0 +1,13 @@
+# Editable install with no version control (DeepTA-CNN==0.0.1)
+filelock==3.20.0
+fsspec==2025.12.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+mpmath==1.3.0
+networkx==3.4.2
+numpy==2.2.6
+pillow==12.0.0
+sympy==1.14.0
+torch==2.9.1+cu130
+torchvision==0.24.1+cu130
+typing_extensions==4.15.0
